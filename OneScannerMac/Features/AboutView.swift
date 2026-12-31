@@ -1,7 +1,7 @@
 import AppKit
 import SwiftUI
 
-/// About 1Scanner (toolbar ⓘ): version and updates, policies, support, telling a friend, the line's channels and
+/// About 1Scanner (toolbar ⓘ): version and updates, policies, telling a friend, the line's channels and
 /// other apps.
 struct AboutView: View {
     @Environment(AppModel.self) private var model
@@ -72,24 +72,13 @@ struct AboutView: View {
 
                 Panel {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text("Free, with optional support").font(.app(15, weight: .semibold))
-                        HStack(alignment: .top) {
-                            Text("""
-                                No ads, no tracking, no account, no subscription. Everything runs on your Mac. If \
-                                1Scanner helps, you can support the developer with crypto.
-                                """)
-                                .font(.app(12.5))
-                                .foregroundStyle(Theme.secondaryText)
-                                .fixedSize(horizontal: false, vertical: true)
-                            Spacer(minLength: 16)
-                            Button {
-                                model.support = .manual
-                            } label: {
-                                Label("Support", systemImage: "heart.fill")
-                            }
-                            .buttonStyle(PrimaryButtonStyle())
-                        }
+                        Text("Free", comment: "About: the app costs nothing").font(.app(15, weight: .semibold))
+                        Text("No ads, no tracking, no account, no subscription. Everything runs on your Mac.")
+                            .font(.app(12.5))
+                            .foregroundStyle(Theme.secondaryText)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
+                    .frame(maxWidth: .infinity, alignment: .leading)
                 }
 
                 Panel {

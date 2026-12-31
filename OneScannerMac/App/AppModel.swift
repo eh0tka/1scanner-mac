@@ -12,16 +12,6 @@ enum Destination: Hashable {
     case about
 }
 
-/// Why the Support sheet is open: the toolbar heart, or the first file 1Scanner made or the first code it read
-/// (once after the first useful action, as in 1Cleaner for Mac; never again after that).
-enum SupportPrompt: Identifiable, Equatable {
-    case manual
-    case afterFirstResult
-    case tellAFriend
-
-    var id: Self { self }
-}
-
 /// A sheet over an open file.
 enum FileSheet: Identifiable, Equatable {
     case compress(UUID)
@@ -104,7 +94,7 @@ final class AppModel {
     var merge = MergeModel()
     var codes = CodesModel()
 
-    var support: SupportPrompt?
+    var isTellingAFriend = false
     var sheet: FileSheet?
     var toast: Toast?
     var errorMessage: String?
@@ -127,14 +117,13 @@ final class AppModel {
     private var toastTask: Task<Void, Never>?
 
     private let engine = PDFEngine.shared
-    private static let supportOfferedKey = "support.offeredAfterFirstResult"
     nonisolated static let savedFilesKey = "friend.savedFiles"
     /// nil: never asked; "later": asked once (comes back once, `friendReturnDays` later); "done": never again.
     nonisolated static let friendStateKey = "friend.state"
     private static let friendAskedAtKey = "friend.askedAt"
     private static let friendReturnDays = 30
-    /// The support offer and Tell a friend never come in the same session.
-    private var offeredSupportThisSession = false
+    /// Tell a friend never comes in the session of the first saved file.
+    private var savedFirstFileThisSession = false
 
     func file(_ id: UUID) -> OpenFile? { files.first { $0.id == id } }
 
@@ -459,7 +448,7 @@ final class AppModel {
         busy = BusyState(title: title, task: task)
     }
 
-    /// The file(s) are on disk: a toast with Show in Finder, and the one-time support offer after the first result.
+    /// The file(s) are on disk: a toast with Show in Finder.
     func saved(_ urls: [URL]) {
         guard let first = urls.first else { return }
         let text = urls.count == 1
@@ -467,29 +456,18 @@ final class AppModel {
             : String(localized: "Saved \(urls.count) files")
         showToast(text, reveal: first)
         let defaults = UserDefaults.standard
-        defaults.set(defaults.integer(forKey: Self.savedFilesKey) + urls.count, forKey: Self.savedFilesKey)
-        offerSupportOnce()
+        let savedBefore = defaults.integer(forKey: Self.savedFilesKey)
+        if savedBefore == 0 { savedFirstFileThisSession = true }
+        defaults.set(savedBefore + urls.count, forKey: Self.savedFilesKey)
         offerFriendIfDue()
     }
 
-    func offerSupportOnce() {
-        let defaults = UserDefaults.standard
-        guard !defaults.bool(forKey: Self.supportOfferedKey) else { return }
-        defaults.set(true, forKey: Self.supportOfferedKey)
-        offeredSupportThisSession = true
-        // After the Save panel and the toast have settled.
-        Task {
-            try? await Task.sleep(for: .milliseconds(900))
-            if support == nil { support = .afterFirstResult }
-        }
-    }
-
-    /// Tell a friend: from the third saved file, never in the session that offered support;
+    /// Tell a friend: from the third saved file, never in the session of the first one;
     /// shown once, and once more 30 days after a Not Now. Marked when shown, so an ignored sheet doesn't come back
     /// sooner.
     private func offerFriendIfDue() {
         let defaults = UserDefaults.standard
-        guard !offeredSupportThisSession, defaults.integer(forKey: Self.savedFilesKey) >= 3 else { return }
+        guard !savedFirstFileThisSession, defaults.integer(forKey: Self.savedFilesKey) >= 3 else { return }
         switch defaults.string(forKey: Self.friendStateKey) {
         case nil:
             defaults.set("later", forKey: Self.friendStateKey)
@@ -501,9 +479,10 @@ final class AppModel {
             return
         }
         defaults.set(Date(), forKey: Self.friendAskedAtKey)
+        // After the Save panel and the toast have settled.
         Task {
             try? await Task.sleep(for: .milliseconds(900))
-            if support == nil { support = .tellAFriend }
+            isTellingAFriend = true
         }
     }
 

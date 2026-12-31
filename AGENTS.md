@@ -5,12 +5,10 @@ behavior stable: don't change them without the maintainer's explicit approval.
 
 ## Product rules
 
-- Free notarized DMG on onebuckapps.com only. Optional crypto support: the toolbar heart, and the Support sheet
-  **once**, after the first useful result (first saved file or first code read; `AppModel.offerSupportOnce`), never
-  again. **Tell a friend** (as in 1Scanner for iPhone; `AppModel.offerFriendIfDue`): a sheet from
-  the third saved file, never in the session that offered support; after Not Now once more 30 days later, never
-  after a share or a copy. It says why we ask and shows the exact message; nothing is sent unless the person picks
-  where. Addresses live only in `Core/Donations.swift` and onebuckapps.com/donate/; only the maintainer changes them.
+- Free notarized DMG on onebuckapps.com only, no donations. **Tell a friend** (as in 1Scanner for iPhone;
+  `AppModel.offerFriendIfDue`): a sheet from the third saved file, never in the session of the first one; after
+  Not Now once more 30 days later, never after a share or a copy. It says why we ask and shows the exact message;
+  nothing is sent unless the person picks where.
   Updates are checked only when the person asks, never in the background. *Install and Relaunch* (same as 1Cleaner for Mac; `Services/Updater.swift`), only on a click and never with unsaved changes:
   downloads the DMG `version.json` names (`dmg`, `sha256`), checks the hash, the bundle id, a higher build and a
   Developer ID signature of the same team as the running copy, puts the new app in its place (the old one goes to
@@ -34,9 +32,9 @@ behavior stable: don't change them without the maintainer's explicit approval.
 
 ## Architecture
 
-- `OneScannerMac/App` — `@main` app and commands, `AppModel` (open files, pages, stamps on pages, saving, support,
+- `OneScannerMac/App` — `@main` app and commands, `AppModel` (open files, pages, stamps on pages, saving,
   updates, thumbnails), `ToolModels` (merge list, QR results), `DebugLaunch`.
-- `OneScannerMac/Core` — models (`PageItem`, `PageSource`, `StampPlacement`, `BuildPlan`), theme, donations, code
+- `OneScannerMac/Core` — models (`PageItem`, `PageSource`, `StampPlacement`, `BuildPlan`), theme, code
   parsing (`CodeContent`, `LinkCheck`, `CodeSymbology`, ported from iOS 1Scanner).
 - `OneScannerMac/Services` — `PDFEngine` (an actor: every PDFKit job — opening, page pictures, building files with
   stamps, password and compression), `Compression` (ladder and "Up to N MB" search), `StampMaker` (paper removal,
@@ -75,7 +73,7 @@ behavior stable: don't change them without the maintainer's explicit approval.
 - Headless QA (DEBUG): QA files live in `-qaDir <folder>` (default `~/Library/Caches/app.antosha.onescanner.mac/qa`).
   Put PDFs, `signature.*` (a photo of a signature) and `qr*` files into its `in/`, then run the built binary with
   `-qa YES`. It opens, signs, compresses, splits, merges, reads codes and exports into `out/` with a PNG per screen and
-  `summary.txt`, then quits; at the end it removes its QA stamps and gives back the support offer and Tell a friend state it found.
+  `summary.txt`, then quits; at the end it removes its QA stamps and gives back the Tell a friend state it found.
   `-qaStamp YES` puts `signature.*` on page 1 of the first PDF, logs Original/Medium/Small/Up to 0.5 MB sizes and
   drives real mouse drags on the stamp, its resize and turn handles (`stamp.txt`, `stamp-handles.png`).
 - Website screenshots (never real people's documents or signatures): `swift tools/make_demo_files.swift <dir>` (app folder)

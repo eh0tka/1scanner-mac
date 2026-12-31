@@ -47,7 +47,6 @@ struct OneScannerMacApp: App {
                     model.destination = .about
                     model.checkForUpdates()
                 }
-                Button("Support the Developer…") { model.support = .manual }
             }
         }
     }

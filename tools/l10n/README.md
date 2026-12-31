@@ -7,7 +7,7 @@ ko, zh-Hans, zh-Hant, id, vi. The app follows macOS's language; About › Langua
 
 Rules for code: every user-facing text is a SwiftUI literal or `String(localized: "…", comment: "…")`, one whole
 sentence per key, counts as `Int` interpolations (plural forms in the catalog), no logic on displayed text. Never
-localize paths, ids, code symbology names (EAN-13, Code 128), crypto networks or brand names.
+localize paths, ids, code symbology names (EAN-13, Code 128) or brand names.
 
 Adding or changing strings (run from the app folder):
 1. `xcodebuild -exportLocalizations -project OneScannerMac.xcodeproj -localizationPath /tmp/l10n -exportLanguage en`

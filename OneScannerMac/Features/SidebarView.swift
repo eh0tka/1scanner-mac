@@ -4,6 +4,23 @@ struct SidebarView: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
+        // Below the list, not over it: with many open files their rows would show through.
+        VStack(spacing: 0) {
+            list
+            Divider()
+            HStack(spacing: 8) {
+                BrandMark(size: 22)
+                VStack(alignment: .leading, spacing: 0) {
+                    Text("1Scanner").font(.app(12, weight: .semibold))
+                    Text("by 1Buck Apps").font(.app(10)).foregroundStyle(Theme.secondaryText)
+                }
+                Spacer()
+            }
+            .padding(12)
+        }
+    }
+
+    private var list: some View {
         List(selection: Binding(get: { model.destination }, set: { model.destination = $0 })) {
             row("Home", systemImage: "house").tag(Destination.home)
 
@@ -37,17 +54,6 @@ struct SidebarView: View {
             }
         }
         .listStyle(.sidebar)
-        .safeAreaInset(edge: .bottom) {
-            HStack(spacing: 8) {
-                BrandMark(size: 22)
-                VStack(alignment: .leading, spacing: 0) {
-                    Text("1Scanner").font(.app(12, weight: .semibold))
-                    Text("by 1Buck Apps").font(.app(10)).foregroundStyle(Theme.secondaryText)
-                }
-                Spacer()
-            }
-            .padding(12)
-        }
     }
 
     private func row(_ title: LocalizedStringKey, systemImage: String) -> some View {

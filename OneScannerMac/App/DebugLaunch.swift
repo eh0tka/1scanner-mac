@@ -89,7 +89,7 @@ enum DebugLaunch {
             }
         }
 
-        // The one-time support offer and Tell a friend would cover later screens; they are shot on their own at the end.
+        // Tell a friend would cover later screens; it is shot on its own at the end.
         let restorePrompts = holdPrompts()
         NSApp.activate(ignoringOtherApps: true)
         try? await Task.sleep(for: .seconds(1))
@@ -217,14 +217,10 @@ enum DebugLaunch {
         await shot("09-stamps")
         model.destination = .about
         await shot("10-about")
-        model.support = .afterFirstResult
-        await shot("11-support")
-        model.support = nil
-        try? await Task.sleep(for: .milliseconds(500))
-        model.support = .tellAFriend
-        await shot("12-tell-a-friend")
-        model.support = nil
-        // Leave this Mac's app as it was: no QA stamps in the library, the one-time support offer still pending.
+        model.isTellingAFriend = true
+        await shot("11-tell-a-friend")
+        model.isTellingAFriend = false
+        // Leave this Mac's app as it was: no QA stamps in the library.
         for stamp in model.stamps.stamps where stamp.name == "QA Signature" || stamp.name == "PAID" {
             model.stamps.delete(stamp.id)
         }
@@ -341,7 +337,7 @@ enum DebugLaunch {
         let input = root.appendingPathComponent("in"), output = root.appendingPathComponent("out")
         try? FileManager.default.createDirectory(at: output, withIntermediateDirectories: true)
         UserDefaults.standard.set(1_000_000, forKey: Compression.limitKey)
-        // The one-time support offer and Tell a friend would cover the screens after the first result.
+        // Tell a friend would cover the screens.
         let restorePrompts = holdPrompts()
         func file(_ name: String) -> URL { input.appendingPathComponent(name) }
         NSApp.activate(ignoringOtherApps: true)
@@ -436,12 +432,11 @@ enum DebugLaunch {
         exit(0)
     }
 
-    /// Keeps the support offer and Tell a friend away during a run and gives this Mac's own state back afterwards.
+    /// Keeps Tell a friend away during a run and gives this Mac's own state back afterwards.
     private static func holdPrompts() -> () -> Void {
         let defaults = UserDefaults.standard
-        let keys = ["support.offeredAfterFirstResult", AppModel.savedFilesKey, AppModel.friendStateKey]
+        let keys = [AppModel.savedFilesKey, AppModel.friendStateKey]
         let saved = keys.map { defaults.object(forKey: $0) }
-        defaults.set(true, forKey: "support.offeredAfterFirstResult")
         defaults.set("done", forKey: AppModel.friendStateKey)
         return {
             for (key, value) in zip(keys, saved) {

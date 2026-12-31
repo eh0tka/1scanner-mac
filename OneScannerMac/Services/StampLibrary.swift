@@ -143,7 +143,7 @@ enum SandboxMigration {
                 try? fileManager.removeItem(at: staging)
             }
         }
-        // Settings (the last size limit, whether support was offered…): keys this copy doesn't have yet.
+        // Settings (the last size limit…): keys this copy doesn't have yet.
         let oldDefaults = container.appendingPathComponent("Preferences/app.antosha.onescanner.mac.plist")
         if let saved = NSDictionary(contentsOf: oldDefaults) as? [String: Any] {
             let defaults = UserDefaults.standard

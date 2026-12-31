@@ -78,10 +78,6 @@ Issues and bug reports are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) befor
 [SECURITY.md](SECURITY.md) for anything that could damage or expose documents. [AGENTS.md](AGENTS.md) is the guide
 for contributors and coding agents; [docs/PRODUCT.md](docs/PRODUCT.md) is the product contract.
 
-## Support the developer
-
-1Scanner for Mac is free. If it saved you time, you can [support the developer with crypto](https://onebuckapps.com/donate/).
-
 ## License
 
 GPL-3.0: see [LICENSE](LICENSE). You may use, study, change and share the code; if you distribute a changed

@@ -46,15 +46,8 @@ struct RootView: View {
             .animation(.easeOut(duration: 0.2), value: model.toast)
             .overlay { busyOverlay }
             .toolbar {
-                // Always on screen, as in 1Cleaner for Mac: support and About.
-                ToolbarItemGroup(placement: .primaryAction) {
-                    Button {
-                        model.support = .manual
-                    } label: {
-                        Label("Support 1Scanner", systemImage: "heart.fill")
-                    }
-                    .foregroundStyle(Theme.accent)
-                    .help("Support the developer")
+                // Always on screen, as in 1Cleaner for Mac.
+                ToolbarItem(placement: .primaryAction) {
                     Button {
                         model.destination = .about
                     } label: {
@@ -73,13 +66,7 @@ struct RootView: View {
             }
             return true
         }
-        .sheet(item: $model.support) { prompt in
-            if prompt == .tellAFriend {
-                TellAFriendView()
-            } else {
-                SupportView(afterResult: prompt == .afterFirstResult)
-            }
-        }
+        .sheet(isPresented: $model.isTellingAFriend) { TellAFriendView() }
         .sheet(item: $model.sheet) { sheet in
             switch sheet {
             case .compress(let id): if let file = model.file(id) { CompressSheet(file: file) }

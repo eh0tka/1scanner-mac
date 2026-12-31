@@ -268,7 +268,8 @@ struct SplitSheet: View {
             }
         }
         .padding(24)
-        .frame(width: 520)
+        // The three mode names need about 525 pt in Russian; a narrower sheet cuts its left edge off.
+        .frame(width: 600)
         .onAppear {
             // Selected pages as the first suggestion.
             let selected = file.pages.enumerated().filter { file.selection.contains($0.element.id) }.map { $0.offset + 1 }

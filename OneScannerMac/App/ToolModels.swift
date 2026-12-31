@@ -121,7 +121,6 @@ extension AppModel {
                 ?? String(localized: "No codes found.")
         } else {
             codes.found.insert(contentsOf: found, at: 0)
-            offerSupportOnce()
         }
     }
 }

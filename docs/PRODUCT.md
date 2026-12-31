@@ -13,9 +13,8 @@ Decisions:
 - **Name and brand:** 1Scanner, the Mac edition of 1Scanner for iPhone. The icon, the red `#E60C09` / `#B80306` and
   the look come from 1Scanner for iPhone. Bundle ID `app.antosha.onescanner.mac`. The name and icon are not covered
   by the code's license (see README).
-- **Distribution and money:** free notarized DMG on onebuckapps.com only, like 1Cleaner for Mac. Optional crypto
-  support: the heart at the top right, and the Support sheet **once, after the first useful result** (the first
-  file 1Scanner saved, or the first QR code it read); never again after that. **Tell a friend**: a sheet from the third saved file, never in the session that offered support, once more 30 days
+- **Distribution and money:** free notarized DMG on onebuckapps.com only, like 1Cleaner for Mac. No donations.
+  **Tell a friend**: a sheet from the third saved file, never in the session of the first one, once more 30 days
   after Not Now; Share… / Copy Message / Not Now with the exact message and the page link. Updates only when the person asks
   (About, app menu), from `onebuckapps.com/1scanner-mac/version.json`; since 1.0.1 **Install and Relaunch**
   downloads, verifies and installs the new version on a click (as in 1Cleaner for Mac).
@@ -38,7 +37,7 @@ Decisions:
 | Password | Save a copy protected with a password, or (for a PDF opened with its password) a copy without it. |
 | Export images | Pages (selection or all) as PNG or JPEG at 100/200/300 dpi, stamps included, into a folder. |
 | QR Codes | From pictures, screenshots pasted with ⌘V (or Paste) and every page of a PDF, with on-device Vision: QR, Micro QR, Aztec, Data Matrix, PDF417 and product/1D codes. Links show the full address with the real site highlighted and warnings (lookalikes, http, IP, shorteners; bundled public suffix list), open only on Open in Browser; Wi-Fi shows network and password with Copy; other content is shown and copied. Nothing opens by itself. Results live while the app runs. |
-| About | Version, Check for Updates, support, Tell a friend, help & legal links, Follow us, other apps. |
+| About | Version, Check for Updates, Tell a friend, help & legal links, Follow us, other apps. |
 
 Home shows the brand ("Private by design · 100% on-device"), a drop zone and tiles: Sign & Stamp, Compress, Merge,
 Split, Read QR Codes, Images to PDF ("No ads. No tracking. No account." below).

@@ -1,5 +1,11 @@
 # 1Scanner for Mac — Release Notes
 
+## 1.1.1 (4)
+
+- The support window with crypto addresses is gone, with the heart in the toolbar and its menu item.
+- With many files open, the sidebar's rows no longer show through the line below them.
+- The Split window is wide enough for its longer names in Russian and Spanish; its left edge was cut off.
+
 ## 1.1.0 (3)
 
 - **17 languages:** English, Russian, Ukrainian, German, Dutch, Spanish, Brazilian Portuguese, French, Italian, Polish,

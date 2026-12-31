@@ -2074,106 +2074,6 @@
         }
       }
     },
-    "1Scanner is free: no ads, no tracking, no subscription. If it saved you time, you can thank the developer with crypto. Any amount helps keep it free." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner бесплатен: без рекламы, отслеживания и подписки. Если он сэкономил вам время, можно отблагодарить разработчика криптовалютой. Любая сумма помогает ему оставаться бесплатным."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner безплатний: без реклами, без стеження, без підписки. Якщо програма зекономила вам час, можна подякувати розробнику криптовалютою. Будь-яка сума допомагає їй залишатися безплатною."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner ist kostenlos: keine Werbung, kein Tracking, kein Abo. Wenn dir die App Zeit gespart hat, kannst du dem Entwickler mit Krypto danken. Jeder Betrag hilft, sie kostenlos zu halten."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner is gratis: geen advertenties, geen tracking, geen abonnement. Heeft het je tijd bespaard, dan kun je de ontwikkelaar bedanken met crypto. Elk bedrag helpt om het gratis te houden."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner es gratis: sin anuncios, sin rastreo, sin suscripción. Si te ha ahorrado tiempo, puedes dar las gracias al desarrollador con cripto. Cualquier cantidad ayuda a que siga siendo gratis."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O 1Scanner é grátis: sem anúncios, sem rastreamento, sem assinatura. Se ele economizou seu tempo, você pode agradecer ao desenvolvedor com cripto. Qualquer valor ajuda a mantê-lo grátis."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner est gratuit : sans publicité, sans suivi, sans abonnement. S’il vous a fait gagner du temps, vous pouvez remercier le développeur en crypto. Chaque don, même petit, aide à le garder gratuit."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner è gratuita: niente pubblicità, niente tracciamento, niente abbonamento. Se ti ha fatto risparmiare tempo, puoi ringraziare lo sviluppatore con le criptovalute. Ogni importo aiuta a mantenerla gratuita."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner jest darmowy: bez reklam, bez śledzenia, bez subskrypcji. Jeśli zaoszczędził ci czas, możesz podziękować twórcy kryptowalutą. Każda kwota pomaga, by pozostał darmowy."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner ücretsizdir: reklam yok, izleme yok, abonelik yok. Size zaman kazandırdıysa geliştiriciye kriptoyla teşekkür edebilirsiniz. Her miktar, uygulamanın ücretsiz kalmasına yardımcı olur."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scannerは無料です。広告なし、トラッキングなし、サブスクリプションなし。時間の節約になったら、暗号資産で開発者に感謝を伝えられます。どんな金額でも、無料で続けるための助けになります。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner는 무료입니다. 광고, 추적, 구독이 없습니다. 1Scanner 덕분에 시간을 아끼셨다면 암호화폐로 개발자에게 감사를 전할 수 있습니다. 적은 금액이라도 앱을 무료로 유지하는 데 도움이 됩니다."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner 是免费的：无广告、无跟踪、无订阅。如果它为你节省了时间，你可以用加密货币感谢开发者。任何金额都能帮助它保持免费。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner 是免費的：無廣告、無追蹤、無訂閱。如果它幫你省下了時間，可以用加密貨幣向開發者致謝。任何金額都能幫助它保持免費。"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner gratis: tanpa iklan, tanpa pelacakan, tanpa langganan. Jika app ini menghemat waktu Anda, Anda bisa berterima kasih kepada pengembang dengan kripto. Berapa pun jumlahnya membantu app ini tetap gratis."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner miễn phí: không quảng cáo, không theo dõi, không gói đăng ký. Nếu ứng dụng giúp bạn tiết kiệm thời gian, bạn có thể cảm ơn nhà phát triển bằng tiền mã hóa. Số tiền nào cũng giúp ứng dụng tiếp tục miễn phí."
-          }
-        }
-      }
-    },
     "1Scanner is free: no ads, no tracking. We don't buy ads, so friends telling friends is how people find it." : {
       "localizations" : {
         "ru" : {
@@ -4418,106 +4318,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Đã thêm vào cả %lld trang"
-          }
-        }
-      }
-    },
-    "Address" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Адрес"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Адреса"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adresse"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adres"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dirección"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Endereço"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adresse"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indirizzo"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adres"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adres"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アドレス"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "주소"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "地址"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "地址"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alamat"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Địa chỉ"
           }
         }
       }
@@ -7703,106 +7503,6 @@
         }
       }
     },
-    "Copy Address" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Скопировать адрес"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Скопіювати адресу"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adresse kopieren"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kopieer adres"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copiar dirección"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copiar Endereço"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copier l’adresse"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copia indirizzo"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kopiuj adres"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adresi Kopyala"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アドレスをコピー"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "주소 복사"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "拷贝地址"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "拷貝地址"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Salin Alamat"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sao chép địa chỉ"
-          }
-        }
-      }
-    },
     "Copy Link" : {
       "localizations" : {
         "ru" : {
@@ -9208,106 +8908,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Xong"
-          }
-        }
-      }
-    },
-    "Done! Support 1Scanner?" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Готово! Поддержать 1Scanner?"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Готово! Підтримаєте 1Scanner?"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fertig! 1Scanner unterstützen?"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klaar! 1Scanner steunen?"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¡Listo! ¿Quieres apoyar a 1Scanner?"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pronto! Quer apoiar o 1Scanner?"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "C’est fait ! Soutenir 1Scanner ?"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fatto! Vuoi sostenere 1Scanner?"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gotowe! Wesprzeć 1Scanner?"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tamamlandı! 1Scanner'ı destekler misiniz?"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完了しました！1Scannerを支援しませんか？"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "완료! 1Scanner를 후원하시겠습니까?"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完成了！要支持 1Scanner 吗？"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完成！要贊助 1Scanner 嗎？"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selesai! Dukung 1Scanner?"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xong! Ủng hộ 1Scanner?"
           }
         }
       }
@@ -13299,106 +12899,6 @@
         }
       }
     },
-    "Free, with optional support" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Бесплатно, поддержка — по желанию"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Безплатно, підтримка — за бажанням"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kostenlos, mit optionaler Unterstützung"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gratis, met optionele steun"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gratis, con apoyo opcional"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Grátis, com apoio opcional"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gratuit, avec soutien facultatif"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gratis, con sostegno facoltativo"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Darmowy, z opcjonalnym wsparciem"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ücretsiz, isteğe bağlı destekle"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無料（支援は任意）"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "무료, 후원은 선택 사항"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "免费，可自愿支持"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "免費，可自願贊助"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gratis, dengan dukungan opsional"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Miễn phí, có thể ủng hộ tùy ý"
-          }
-        }
-      }
-    },
     "From an Image File…" : {
       "localizations" : {
         "ru" : {
@@ -17075,106 +16575,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Trang sau"
-          }
-        }
-      }
-    },
-    "No ads, no tracking, no account, no subscription. Everything runs on your Mac. If 1Scanner helps, you can support the developer with crypto." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Без рекламы, отслеживания, аккаунта и подписки. Все работает на вашем Mac. Если 1Scanner вам помогает, можно поддержать разработчика криптовалютой."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Без реклами, без стеження, без облікового запису, без підписки. Усе працює на вашому Mac. Якщо 1Scanner вам допомагає, можна підтримати розробника криптовалютою."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine Werbung, kein Tracking, kein Account, kein Abo. Alles läuft auf deinem Mac. Wenn dir 1Scanner hilft, kannst du den Entwickler mit Krypto unterstützen."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen advertenties, geen tracking, geen account, geen abonnement. Alles werkt op je Mac. Helpt 1Scanner je, dan kun je de ontwikkelaar steunen met crypto."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sin anuncios, sin rastreo, sin cuenta, sin suscripción. Todo funciona en tu Mac. Si 1Scanner te ayuda, puedes apoyar al desarrollador con cripto."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sem anúncios, sem rastreamento, sem conta, sem assinatura. Tudo funciona no seu Mac. Se o 1Scanner ajudar, você pode apoiar o desenvolvedor com cripto."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sans publicité, sans suivi, sans compte, sans abonnement. Tout se passe sur votre Mac. Si 1Scanner vous est utile, vous pouvez soutenir le développeur en crypto."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Niente pubblicità, niente tracciamento, niente account, niente abbonamento. Tutto funziona sul tuo Mac. Se 1Scanner ti è utile, puoi sostenere lo sviluppatore con le criptovalute."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bez reklam, bez śledzenia, bez konta, bez subskrypcji. Wszystko działa na twoim Macu. Jeśli 1Scanner ci pomaga, możesz wesprzeć twórcę kryptowalutą."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Reklam yok, izleme yok, hesap yok, abonelik yok. Her şey Mac'inizde çalışır. 1Scanner işinize yararsa geliştiriciyi kriptoyla destekleyebilirsiniz."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "広告なし、トラッキングなし、アカウント不要、サブスクリプションなし。すべてMac上で動作します。1Scannerが役に立ったら、暗号資産で開発者を支援できます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "광고, 추적, 계정, 구독이 없습니다. 모든 작업은 Mac에서 처리됩니다. 1Scanner가 도움이 된다면 암호화폐로 개발자를 후원할 수 있습니다."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无广告、无跟踪、无需账户、无订阅。一切都在你的 Mac 上运行。如果 1Scanner 对你有帮助，你可以用加密货币支持开发者。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無廣告、無追蹤、無需帳號、無訂閱。一切都在你的 Mac 上執行。如果 1Scanner 對你有幫助，可以用加密貨幣贊助開發者。"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tanpa iklan, tanpa pelacakan, tanpa akun, tanpa langganan. Semuanya berjalan di Mac Anda. Jika 1Scanner membantu, Anda bisa mendukung pengembang dengan kripto."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không quảng cáo, không theo dõi, không tài khoản, không gói đăng ký. Mọi thứ chạy trên máy Mac của bạn. Nếu 1Scanner hữu ích, bạn có thể ủng hộ nhà phát triển bằng tiền mã hóa."
           }
         }
       }
@@ -21385,106 +20785,6 @@
         }
       }
     },
-    "QR code of the %@ address" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "QR-код адреса %@"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "QR-код адреси %@"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "QR-Code der %@-Adresse"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "QR-code van het %@-adres"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Código QR de la dirección de %@"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "QR code do endereço %@"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Code QR de l’adresse %@"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Codice QR dell'indirizzo %@"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kod QR adresu %@"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ adresinin QR kodu"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@アドレスのQRコード"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 주소의 QR 코드"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 地址的二维码"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ 地址的行動條碼"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kode QR alamat %@"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mã QR của địa chỉ %@"
-          }
-        }
-      }
-    },
     "QR Codes" : {
       "localizations" : {
         "ru" : {
@@ -25259,206 +24559,6 @@
         }
       }
     },
-    "Send" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Монеты"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Монети"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Senden"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stuur"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enviar"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enviar"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Envoyer"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Invia"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wyślij"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gönderilebilir"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "送れるコイン"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "보낼 코인"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "发送"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "傳送"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kirim"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gửi"
-          }
-        }
-      }
-    },
-    "Send only on the networks listed above. Coins sent on another network can't be recovered." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Отправляйте только в сетях, указанных выше. Монеты, отправленные в другой сети, вернуть нельзя."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Надсилайте лише в мережах, указаних вище. Монети, надіслані в іншій мережі, повернути неможливо."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sende nur über die oben aufgeführten Netzwerke. Über ein anderes Netzwerk gesendete Coins können nicht wiederhergestellt werden."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stuur alleen via de netwerken hierboven. Munten die via een ander netwerk zijn gestuurd, kunnen niet worden teruggehaald."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Envía solo por las redes indicadas arriba. Las monedas enviadas por otra red no se pueden recuperar."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Envie somente pelas redes listadas acima. Moedas enviadas por outra rede não podem ser recuperadas."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Envoyez uniquement sur les réseaux indiqués ci-dessus. Les cryptomonnaies envoyées sur un autre réseau ne peuvent pas être récupérées."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Invia solo sulle reti elencate sopra. Le monete inviate su un'altra rete non si possono recuperare."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wysyłaj tylko w sieciach wymienionych powyżej. Środków wysłanych w innej sieci nie da się odzyskać."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yalnızca yukarıda listelenen ağlar üzerinden gönderin. Başka bir ağ üzerinden gönderilen kripto paralar geri alınamaz."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "上記のネットワークでのみ送金してください。別のネットワークで送ったコインは復元できません。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "위에 표시된 네트워크로만 보내세요. 다른 네트워크로 보낸 코인은 복구할 수 없습니다."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "请仅通过上面列出的网络发送。通过其他网络发送的币将无法找回。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "只能透過上方列出的網路傳送。透過其他網路傳送的幣將無法找回。"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kirim hanya melalui jaringan yang tercantum di atas. Koin yang dikirim melalui jaringan lain tidak dapat dipulihkan."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chỉ gửi qua các mạng được liệt kê ở trên. Tiền mã hóa gửi qua mạng khác sẽ không thể khôi phục."
-          }
-        }
-      }
-    },
     "Share" : {
       "localizations" : {
         "ru" : {
@@ -27459,406 +26559,6 @@
         }
       }
     },
-    "Support" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поддержать"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Підтримати"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unterstützen"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Steun"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apoyar"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apoiar"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Soutenir"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sostieni"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wesprzyj"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Destek"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "支援する"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "후원하기"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "支持"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "贊助"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dukung"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ủng hộ"
-          }
-        }
-      }
-    },
-    "Support 1Scanner" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поддержать 1Scanner"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Підтримати 1Scanner"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner unterstützen"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Steun 1Scanner"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apoyar a 1Scanner"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apoiar o 1Scanner"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Soutenir 1Scanner"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sostieni 1Scanner"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wesprzyj 1Scanner"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner'ı Destekle"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scannerを支援"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1Scanner 후원하기"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "支持 1Scanner"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "贊助 1Scanner"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dukung 1Scanner"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ủng hộ 1Scanner"
-          }
-        }
-      }
-    },
-    "Support the developer" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поддержать разработчика"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Підтримати розробника"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entwickler unterstützen"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Steun de ontwikkelaar"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apoya al desarrollador"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apoiar o desenvolvedor"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Soutenir le développeur"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sostieni lo sviluppatore"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wesprzyj twórcę"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geliştiriciyi destekleyin"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開発者を支援"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "개발자 후원"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "支持开发者"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "贊助開發者"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dukung pengembang"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ủng hộ nhà phát triển"
-          }
-        }
-      }
-    },
-    "Support the Developer…" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поддержать разработчика…"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Підтримати розробника…"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entwickler unterstützen …"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Steun de ontwikkelaar…"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apoyar al desarrollador…"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apoiar o Desenvolvedor…"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Soutenir le développeur…"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sostieni lo sviluppatore…"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wesprzyj twórcę…"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geliştiriciyi Destekle…"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開発者を支援…"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "개발자 후원…"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "支持开发者…"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "贊助開發者…"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dukung Pengembang…"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ủng hộ nhà phát triển…"
-          }
-        }
-      }
-    },
     "Tell a friend" : {
       "localizations" : {
         "ru" : {
@@ -29136,106 +27836,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Trang web thật là %@, không phải %@."
-          }
-        }
-      }
-    },
-    "The same addresses are on onebuckapps.com/donate." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Эти же адреса есть на onebuckapps.com/donate."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ті самі адреси є на onebuckapps.com/donate."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dieselben Adressen findest du auf onebuckapps.com/donate."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dezelfde adressen staan op onebuckapps.com/donate."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Las mismas direcciones están en onebuckapps.com/donate."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Os mesmos endereços estão em onebuckapps.com/donate."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Les mêmes adresses figurent sur onebuckapps.com/donate."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gli stessi indirizzi sono su onebuckapps.com/donate."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Te same adresy są na onebuckapps.com/donate."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aynı adresler onebuckapps.com/donate sayfasında da var."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "同じアドレスはonebuckapps.com/donateにも掲載されています。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "같은 주소가 onebuckapps.com/donate에도 있습니다."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "onebuckapps.com/donate 上也有相同的地址。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "onebuckapps.com/donate 上也有相同的地址。"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alamat yang sama juga ada di onebuckapps.com/donate."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Các địa chỉ này cũng có trên onebuckapps.com/donate."
           }
         }
       }
@@ -32157,6 +30757,207 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Chữ ký, chữ ký tắt hoặc con dấu công ty của bạn, với nền giấy được tự động loại bỏ. Chúng chỉ được lưu trên máy Mac này. 1Scanner đặt hình ảnh của chính bạn lên tài liệu; bản thân việc này không làm cho chữ ký có giá trị pháp lý."
+          }
+        }
+      }
+    },
+    "Free" : {
+      "comment" : "About: the app costs nothing",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kostenlos"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gratis"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gratuit"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gratis"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gratis"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無料"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무료"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gratis"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Za darmo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grátis"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бесплатно"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ücretsiz"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Безкоштовно"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Miễn phí"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "免费"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "免費"
+          }
+        }
+      }
+    },
+    "No ads, no tracking, no account, no subscription. Everything runs on your Mac." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Werbung, kein Tracking, kein Account, kein Abo. Alles läuft auf deinem Mac."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin anuncios, sin rastreo, sin cuenta, sin suscripción. Todo funciona en tu Mac."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas de publicité, pas de suivi, pas de compte, pas d'abonnement. Tout se passe sur votre Mac."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tanpa iklan, tanpa pelacakan, tanpa akun, tanpa langganan. Semuanya berjalan di Mac Anda."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niente pubblicità, niente tracciamento, niente account, niente abbonamento. Tutto funziona sul tuo Mac."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "広告、トラッキング、アカウント、サブスクリプションはありません。すべてMac上で動作します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "광고, 추적, 계정, 구독이 없습니다. 모든 작업은 Mac에서 실행됩니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen advertenties, geen tracking, geen account, geen abonnement. Alles draait op je Mac."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bez reklam, śledzenia, konta i subskrypcji. Wszystko działa na Twoim Macu."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sem anúncios, sem rastreamento, sem conta, sem assinatura. Tudo roda no seu Mac."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без рекламы, слежки, аккаунта и подписки. Все работает на вашем Mac."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reklam, izleme, hesap ve abonelik yok. Her şey Mac'inizde çalışır."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без реклами, стеження, акаунта й підписки. Усе працює на вашому Mac."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không quảng cáo, không theo dõi, không tài khoản, không gói đăng ký. Mọi thứ chạy trên máy Mac của bạn."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无广告、无跟踪、无账户、无订阅。一切都在你的 Mac 上运行。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "沒有廣告、沒有追蹤、沒有帳號、沒有訂閱。一切都在你的 Mac 上執行。"
           }
         }
       }

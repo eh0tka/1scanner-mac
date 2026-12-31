@@ -2,7 +2,7 @@ import AppKit
 import SwiftUI
 
 /// "Tell a friend" (as in 1Scanner for iPhone): once after the third saved file, never in the
-/// session that offered support; after Not Now it comes back once, 30 days later (`AppModel.offerFriendIfDue`).
+/// session of the first one; after Not Now it comes back once, 30 days later (`AppModel.offerFriendIfDue`).
 /// It says why we ask and what the friend gets; nothing is sent unless the person picks where.
 struct TellAFriendView: View {
     @Environment(AppModel.self) private var model
